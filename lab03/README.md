@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Kyaw Swar Htun_ |
+| **Nickname** | _Owen_ |
+| **Student ID** | 692115505 |
 | **Section** | 701 |
 
 ## How to run
@@ -20,14 +20,14 @@ npm run broken   # the API returns 500 → you should see your error message
 
 ## Screenshot
 
-_Add a screenshot of your page with the weather line: save it as `screenshot.png` in lab03 and it shows here._
+
 
 ![My Kad Café page](screenshot.png)
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+_fetch needs await twice because the first one waits for the server's answer (the Response), and the second (res.json()) waits for the body to be read and parsed. fetch does not throw on 404/500, so getJSON checks res.ok and throws HTTP <status> itself. While waiting, my page shows "Loading menu…"; if the request fails it shows a red error message, and the weather box has its own try/catch so the menu still works._
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+_Used Claude to generate and explain the codes that i dont understand so that i could learn_

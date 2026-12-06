@@ -28,3 +28,5 @@ How to test API endpoints using curl_
 
 _I used AI to help explain the lab instructions and understand the Node.js HTTP server code._
 
+
+Lab 1 status: completed.

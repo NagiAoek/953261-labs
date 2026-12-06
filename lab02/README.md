@@ -31,3 +31,5 @@ _ how to use JavaScript array methods such as map(), filter(), find(), reduce(),
 ## AI-use statement
 
 _to help explain JavaScript array methods, review my code, and understand how to implement my own function_
+
+Lab 2 status: completed.

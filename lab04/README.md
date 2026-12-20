@@ -21,6 +21,7 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 | Request | Answer |
 |---|---|
+<<<<<<< HEAD
 | `GET /api/hello` | 200, welcome message |
 | `GET /api/shop` | 200, the shop |
 | `GET /api/menu` | 200, all 9 menu items |
@@ -30,6 +31,10 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | `GET /api/orders` | 200, display all orders |
 | `DELETE /api/orders/:id` | 204, delete an order |
 
+=======
+| `GET /api/shop` | 200, the shop |
+| _add one row for each of your routes_ | |
+>>>>>>> 7b9c012a3debd070d3338f3b9a91a717ec037a9c
 
 ## Screenshot
 
@@ -39,6 +44,7 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 ## What I learned today
 
+<<<<<<< HEAD
 _How to read JSON request bodies using express.json()_
 _The difference between 400 Bad Request and 404 Not Found_
 _How to handle errors and return appropriate HTTP status codes_
@@ -46,3 +52,10 @@ _How to handle errors and return appropriate HTTP status codes_
 ## AI-use statement
 
 _AI to fix errors, understand unfamiliar concepts, and learn how the code works_
+=======
+_Learn what was wrong in a 400 case compare with a 404 and where data are stores_
+
+## AI-use statement
+
+_to fix errors and learn what i didn't know_
+>>>>>>> 7b9c012a3debd070d3338f3b9a91a717ec037a9c

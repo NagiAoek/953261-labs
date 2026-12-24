@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Kyaw Swar Htun_ |
+| **Nickname** | _Owen_ |
+| **Student ID** | _692115505_ |
 | **Section** | 701 |
 
 ## How to run
@@ -21,8 +21,10 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
-
+| `/menu` | `menu.ejs` | `title`, `items` |
+| `/menu?category=drink (or food, dessert)` | `menu.ejs` | `title`, `items` |
+| `/menu/:id (e.g. /menu/F01)` | `item.ejs` | `title`, `items` |
+| `/about` | `about.ejs` | `title`, `shop` |
 ## Screenshot
 
 _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and it shows here._
@@ -31,8 +33,12 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+_How to build pages on the server with Express and EJS using res.render.
+How to reuse the head, header and footer on every page with partials and include.
+How to use <%= %> to show values safely, and forEach and if inside a template.
+How to use req.query to filter the menu and req.params to show one item.
+Why the 404 handler must come after all the other routes._
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+_Use claude to help with the coding and errors _

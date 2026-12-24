@@ -1,0 +1,18 @@
+{
+  "name": "953261-practice-test",
+  "version": "1.0.0",
+  "description": "953261 — mini practice lab test (Weeks 2–5), 20 minutes",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}

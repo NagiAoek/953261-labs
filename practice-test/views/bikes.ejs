@@ -1,0 +1,19 @@
+<%# Question 3b (2 points): show the title in <title> and <h1>, and one <li> for each bike.
+    available:     City Cruiser: 120 THB
+    not available: Family Tandem: not available %>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1><%= title %></h1>
+  <ul>
+    <% for (const bike of bikes){ %>
+    
+    <li><%= bike.name %> : <%= bike.available ? `${bike.price}THB `: "not available" %></li>
+  <%}%></ul>
+</body>
+</html>
